@@ -30,13 +30,6 @@
 <p align="center"><b><img src="https://api.iconify.design/lucide/settings.svg?color=%23F2A0B5" width="20" height="20" alt=""/> Tools</b><br/><br/>
 <img src="https://skillicons.dev/icons?i=docker,git,github,unity,linux,aws,vercel,figma" alt="docker, git, github, unity, linux, aws, vercel, figma"/></p>
 
-## <img src="https://api.iconify.design/lucide/rocket.svg?color=%23F2A0B5" width="20" height="20" alt=""/> Things I've built
-
-| | |
-|---|---|
-| <img src="https://api.iconify.design/lucide/bug.svg?color=%23F2A0B5" width="20" height="20" alt=""/> **[ASA-RootIQ](https://github.com/ananya-asa/ASA-RootIQ)**<br/>Don't just fix bugs. Understand them. | <img src="https://api.iconify.design/lucide/link.svg?color=%23F2A0B5" width="20" height="20" alt=""/> **[URL Shortener](https://github.com/ananya-asa/asastudios-url-shortener)**<br/>Click analytics with FastAPI, PostgreSQL and Docker. |
-| <img src="https://api.iconify.design/lucide/sun.svg?color=%23F2A0B5" width="20" height="20" alt=""/> **[Solar AR Training](https://github.com/ananya-asa/Solar-AR-Training-MVP)**<br/>An AR training MVP in C#. | <img src="https://api.iconify.design/lucide/compass.svg?color=%23F2A0B5" width="20" height="20" alt=""/> **[Smart Campus Navigation](https://github.com/ananya-asa/SMART-CAMPUS-NAVIGATION-SYSTEM)**<br/>Finding your way around campus. |
-
 ## <img src="https://api.iconify.design/lucide/bar-chart-3.svg?color=%23F2A0B5" width="20" height="20" alt=""/> Level stats
 
 <p align="center">
