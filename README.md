@@ -13,7 +13,7 @@
 
 </div>
 
-## <img src="https://api.iconify.design/lucide/wrench.svg?color=%23F2A0B5" width="20" height="20" alt=""/> My toolkit
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=70&color=0:F2A0B5,100:6FB7B0&text=My%20toolkit&fontSize=30&fontColor=2B1E2F&animation=twinkling" alt="My toolkit"/>
 
 <p align="center"><b><img src="https://api.iconify.design/lucide/code.svg?color=%23F2A0B5" width="20" height="20" alt=""/> Languages</b><br/><br/>
 <img src="https://skillicons.dev/icons?i=py,js,ts,cs,java,c,cpp" alt="py, js, ts, cs, java, c, cpp"/></p>
@@ -30,7 +30,7 @@
 <p align="center"><b><img src="https://api.iconify.design/lucide/settings.svg?color=%23F2A0B5" width="20" height="20" alt=""/> Tools</b><br/><br/>
 <img src="https://skillicons.dev/icons?i=docker,git,github,unity,linux,aws,vercel,figma" alt="docker, git, github, unity, linux, aws, vercel, figma"/></p>
 
-## <img src="https://api.iconify.design/lucide/bar-chart-3.svg?color=%23F2A0B5" width="20" height="20" alt=""/> Level stats
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=70&color=0:F2A0B5,100:6FB7B0&text=Level%20stats&fontSize=30&fontColor=2B1E2F&animation=twinkling" alt="Level stats"/>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ananya-asa&theme=radical" alt="Profile summary"/>
@@ -39,7 +39,7 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ananya-asa&theme=radical" alt="Languages by repository"/>
 </p>
 
-## <img src="https://api.iconify.design/lucide/gamepad-2.svg?color=%23F2A0B5" width="20" height="20" alt=""/> Snack time
+<img width="100%" src="https://capsule-render.vercel.app/api?type=soft&height=70&color=0:F2A0B5,100:6FB7B0&text=Snack%20time&fontSize=30&fontColor=2B1E2F&animation=twinkling" alt="Snack time"/>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ananya-asa/ananya-asa/output/snake.svg" alt="Snake eating my contribution graph"/>
